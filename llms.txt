@@ -1,28 +1,29 @@
 # B&F Desenvolvimento Web
 
-> A B&F Desenvolvimento Web é um estúdio de criação de sites de Belo Horizonte que desenha e programa sites institucionais, landing pages, lojas virtuais e convites digitais para pequenos e médios negócios de BH e região.
+> A B&F Desenvolvimento Web é um estúdio de desenvolvimento web de Belo Horizonte que cria sites profissionais, landing pages, lojas virtuais e sistemas personalizados para empresas de BH e de todo o Brasil.
 
-A B&F é tocada por dois irmãos, que são os próprios desenvolvedores: quem conversa com o cliente é quem desenha e programa o site, sem intermediário. Os sites são pensados primeiro para o celular, carregam rápido, ficam prontos para o Google e levam o visitante direto para a conversa no WhatsApp.
+A B&F foi criada em novembro de 2026 por dois fundadores: Bryan Kennedy (Fundador e Gestor de Projetos: gestão dos projetos, desenvolvimento web e relacionamento com os clientes) e Fernando Oliveira (Cofundador e Diretor Criativo: criação visual, identidade dos projetos e comunicação digital). Quem conversa com o cliente é quem desenha e programa o projeto, sem intermediário. Os sites são pensados primeiro para o celular, carregam rápido, ficam prontos para o Google e levam o visitante direto para a conversa no WhatsApp.
 
-Atende Belo Horizonte e região, com reunião presencial se o cliente preferir, e outras cidades online. Todos os planos são sob orçamento; hospedagem, domínio, integrações e manutenção são definidos no orçamento. Depois da publicação, a B&F faz ajustes, atualizações e manutenção.
+Atende Belo Horizonte e região, com reunião presencial se o cliente preferir, e empresas de todo o Brasil online. Todos os planos são sob orçamento; hospedagem, domínio, integrações e manutenção são definidos no orçamento. Depois da publicação, a B&F faz ajustes, atualizações e manutenção.
 
 Contato: WhatsApp (31) 99792-7365 (https://wa.me/5531997927365) · E-mail: bfwebcomerce@gmail.com · Instagram: @bfwebcomerce (https://www.instagram.com/bfwebcomerce/)
 
 ## Páginas principais
 
-- [Início](https://bfwebcomerce.com.br/): Estúdio de criação de sites em Belo Horizonte: sites institucionais, landing pages, lojas virtuais e convites digitais rápidos no celular. Orçamento grátis no WhatsApp.
-- [Serviços](https://bfwebcomerce.com.br/servicos/): Criação de sites institucionais, landing pages, lojas virtuais, convites digitais e experiências 3D para empresas de Belo Horizonte e região. Veja como funciona.
+- [Início](https://bfwebcomerce.com.br/): Criação de sites profissionais em Belo Horizonte: sites institucionais, lojas virtuais e sistemas sob medida para empresas de BH e de todo o Brasil. Veja projetos reais.
+- [Serviços](https://bfwebcomerce.com.br/servicos/): Sites institucionais, landing pages, lojas virtuais, sistemas personalizados, convites e 3D: para quem é cada serviço, o que resolve e como funciona.
 - [Planos](https://bfwebcomerce.com.br/planos/): Compare os planos de site da B&F: Essencial (landing page), Premium (multipáginas), Premium Experience e 3D sob medida. Todos sob orçamento, sem preço surpresa.
-- [Portfólio](https://bfwebcomerce.com.br/portfolio/): Veja trabalhos da B&F: o site do Fofinhos Hotel Pet e um convite digital, de clientes, e sites demonstrativos de hamburgueria, odontologia e estética automotiva, além de um painel de anamnese sob medida.
+- [Projetos](https://bfwebcomerce.com.br/portfolio/): Estudos de caso da B&F: sites, sistemas e convites feitos para clientes, além de demonstrações e conceitos. Necessidade, solução e funcionalidades de cada projeto.
 - [Parcerias](https://bfwebcomerce.com.br/parcerias/): Conheça os parceiros da B&F, como Elisângela Rezende, do Podcast Empreender, que fortalece o empreendedorismo em Ribeirão das Neves e região.
-- [Sobre nós](https://bfwebcomerce.com.br/sobre/): A B&F é um estúdio de criação de sites de Belo Horizonte tocado por dois irmãos: quem conversa com você é quem desenha e programa o seu site, sem intermediário.
-- [Contato](https://bfwebcomerce.com.br/contato/): Peça um orçamento de site pelo WhatsApp (31) 99792-7365 ou pelo formulário. A B&F atende Belo Horizonte e região presencialmente e outras cidades online.
+- [Sobre nós](https://bfwebcomerce.com.br/sobre/): Conheça Bryan Kennedy e Fernando Oliveira, fundadores da B&F, estúdio de desenvolvimento web criado em novembro de 2026 em Belo Horizonte.
+- [Contato](https://bfwebcomerce.com.br/contato/): Peça um orçamento pelo WhatsApp (31) 99792-7365, por e-mail ou pelo formulário. A B&F atende Belo Horizonte e região presencialmente e empresas de todo o Brasil online.
 
 ## Serviços
 
 - **Sites institucionais:** Site com várias páginas, rápido no celular, pronto para o Google e com o WhatsApp a um toque, para clínicas, escritórios e prestadores de serviço.
 - **Landing pages:** Página única com um só objetivo: transformar quem chega de um anúncio ou do Instagram em mensagem no WhatsApp.
 - **Lojas virtuais:** Catálogo, carrinho e pagamento online para vender sem depender só do direct.
+- **Sistemas sob medida:** Painéis administrativos, gestão de clientes, agendamentos, formulários digitais, sistemas internos, portais e aplicações web, desenvolvidos conforme a necessidade de cada projeto.
 - **Convites digitais:** Convite com envelope animado que abre no celular e confirmação de presença direto numa planilha do Google.
 - **Experiências 3D:** Produto em 3D que o cliente gira e explora no próprio navegador, avaliado no plano 3D sob medida.
 
@@ -56,19 +57,19 @@ São quatro etapas. Primeiro, uma conversa para entender o que você vende e par
 
 ### A B&F atende só em Belo Horizonte?
 
-A B&F é de Belo Horizonte e atende BH e região, com reunião presencial se você preferir. Clientes de outras cidades são atendidos online, pelo WhatsApp e por chamada de vídeo.
+A B&F é de Belo Horizonte e atende BH e região, com reunião presencial se você preferir. Empresas de outras cidades e de todo o Brasil são atendidas online, pelo WhatsApp e por chamada de vídeo.
 
 ### Quem vai fazer o meu site?
 
-A B&F é tocada por dois irmãos, que são os próprios desenvolvedores. Quem conversa com você é quem desenha e programa o seu site, sem intermediário e sem atendente.
+A B&F tem dois fundadores. Bryan Kennedy cuida da gestão do projeto, do desenvolvimento e do contato com você; Fernando Oliveira cuida da criação visual, da identidade e da comunicação. Quem conversa com você é quem desenha e programa o seu projeto, sem intermediário.
 
 ### O site vai funcionar bem no celular?
 
 Sim. Todo site da B&F é pensado primeiro para o celular, que é onde a maioria dos clientes pesquisa, e testado em vários aparelhos antes de ir para o ar.
 
-### A B&F faz loja virtual e convite digital?
+### A B&F faz loja virtual, sistema e convite digital?
 
-Sim. Além de sites institucionais e landing pages, a B&F cria lojas virtuais com catálogo, carrinho e pagamento online, e convites digitais com envelope animado e confirmação de presença que cai direto numa planilha do Google.
+Sim. Além de sites institucionais e landing pages, a B&F cria lojas virtuais com catálogo, carrinho e pagamento online, sistemas sob medida (como painéis administrativos, gestão de clientes, agendamentos e formulários digitais) e convites digitais com confirmação de presença. As funcionalidades são definidas conforme a necessidade de cada projeto.
 
 ### Tem suporte depois que o site está no ar?
 
@@ -79,4 +80,4 @@ Sim. A B&F faz ajustes, atualizações e manutenção depois da publicação, pa
 - [Sobre a B&F](https://bfwebcomerce.com.br/sobre/)
 - [Contato e orçamento](https://bfwebcomerce.com.br/contato/)
 
-Atualizado em 2026-12-09.
+Atualizado em 2026-12-18.
